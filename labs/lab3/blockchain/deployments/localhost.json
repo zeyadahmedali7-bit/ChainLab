@@ -1,0 +1,16 @@
+{
+  "network": "localhost",
+  "deployedAt": "2026-05-15T17:13:59.910Z",
+  "deployedBlock": 5,
+  "organizer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "electionTitle": "Lab 3 Classroom Vote: Best Blockchain Use Case",
+  "votingDurationSeconds": 300,
+  "proposalNames": [
+    "Certificate verification",
+    "Supply chain transparency",
+    "Campus voting system"
+  ],
+  "contracts": {
+    "ClassroomVoting": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512"
+  }
+}
