@@ -1,4 +1,4 @@
-# Blockchain Complementary Guide Kit
+# ⛓️ ChainLab: Blockchain Complementary Guide Kit
 
 A Docker-first Guide workspace for the rescued blockchain course led by **Eng. Ahmed Metwalli**.
 
